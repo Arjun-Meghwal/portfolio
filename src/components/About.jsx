@@ -57,7 +57,7 @@ const TAGS = [
 ];
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1dzKQhIpXo3Z0qzZwD8-AkwIYygfy9efX/view?usp=drivesdk";
+  "https://drive.google.com/file/d/1TVGh-0HReg8WlEzh3sBq5E-4bAqqxDZh/view?usp=drivesdk";
 
 export default memo(function About() {
   const socialLinksElements = useMemo(
